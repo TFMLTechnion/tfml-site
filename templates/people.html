@@ -17,6 +17,7 @@
       <h3 class="person-name">{{ person.name }}</h3>
       <p class="person-role">{{ person.role }}</p>
       {% if person.education %}<ul class="person-edu">{% for e in person.education %}<li>{{ e }}</li>{% endfor %}</ul>{% endif %}
+      {% if person.fields %}<p class="person-project">{{ person.fields }}</p>{% endif %}
       {% if person.project %}<p class="person-project">Project: {{ person.project }}</p>{% endif %}
       {% if person.thesis %}<p class="person-project">M.Sc. thesis: {{ person.thesis }}</p>{% endif %}
       {% if person.note %}<p class="person-note">{% if person.note_url %}<a href="{{ person.note_url }}">{{ person.note }}</a>{% else %}{{ person.note }}{% endif %}</p>{% endif %}
