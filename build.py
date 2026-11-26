@@ -78,8 +78,11 @@ def load_content():
     facilities = yaml.safe_load((CONTENT / "facilities.yml").read_text(encoding="utf-8"))
     code = yaml.safe_load((CONTENT / "code.yml").read_text(encoding="utf-8"))
 
-    rank = {"under review": 0, "submitted": 0, "accepted": 1}
-    pubs.sort(key=lambda p: (-int(p["year"]), rank.get(p.get("status"), 2), p["authors"]))
+    # Within a year: whatever order the file asks for, then published and accepted work,
+    # and the papers still under review last.
+    rank = {"under review": 2, "submitted": 2, "accepted": 1}
+    pubs.sort(key=lambda p: (-int(p["year"]), int(p.get("order", 50)),
+                             rank.get(p.get("status"), 0), p["authors"]))
     for p in pubs:
         p["image_url"] = find_image("", p["image"]) if p.get("image") else None
     for p in pubs:

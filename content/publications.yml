@@ -3,18 +3,12 @@
 # Fields: authors, title, venue, year  +  optional volume, pages, url, status, section, note
 #   status:  accepted | under review   (shown as a small tag; leave out for published papers)
 #   section: journal (default) | chapter | proceedings
+#   order:   lowest first within a year; papers without one follow, published
+#            and accepted before those under review
 # Papers are sorted by year automatically. To add one, copy a block and edit it.
 # ------------------------------------------------------------------
 
 # --------------------------- Under review ----------------------------
-- authors: Jose, J. T., Friedmann, G. & Ram, O.
-  title: "Coherent structure transport in turbulent axisymmetric pipe expansions"
-  venue: Physical Review Fluids
-  year: 2026
-  status: under review
-  url: https://arxiv.org/abs/2603.19457
-  note: arXiv:2603.19457
-
 - authors: Xiao, D., Jose, J. T., Parizat, A., Orange Kedem, R., Sznitman, J., Ram, O. & Shechtman, Y.
   title: "High-density monocular 3D particle image velocimetry by wavefront shaping and deep learning"
   venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
@@ -36,7 +30,14 @@
   status: under review
 
 # ---------------------------- Accepted -------------------------------
-# (none at the moment; copy a block here and add "status: accepted")
+- authors: Jose, J. T., Friedmann, G. & Ram, O.
+  title: "Coherent structure transport in turbulent axisymmetric pipe expansions"
+  venue: Physical Review Fluids
+  year: 2026
+  status: accepted
+  url: https://doi.org/10.1103/66js-32lz
+  note: arXiv:2603.19457          # volume and pages to follow once it is online
+  order: 1
 
 # ---------------------------- Published ------------------------------
 - authors: Heppner, R., Chandravamsi, H., Gichon, Y., Frankel, S. H. & Ram, O.
@@ -48,6 +49,7 @@
   url: https://doi.org/10.1017/jfm.2026.12130
   image: home/pub-constriction.jpg
   blurb: How a shock wave splits into reflected and transmitted waves at a short narrowing, and simple models that predict both.
+  order: 3
 
 - authors: Jose, J. T., Jacobson, A., Shenoy, D. V., Frankel, S. H. & Ram, O.
   title: "Dynamic masking for boundary-aware velocity reconstruction in volumetric particle tracking with moving solids"
@@ -58,6 +60,7 @@
   url: https://doi.org/10.1088/1361-6501/aea7c4
   image: home/pub-ledm.jpg
   blurb: A reconstruction method that knows where the moving body is, so the measured flow obeys the surface it touches.
+  order: 2
 
 - authors: Jose, J. T., Friedmann, G., Feld, D. & Ram, O.
   title: "Effect of expansion geometry on turbulence in axisymmetric pipe flows"
@@ -68,6 +71,7 @@
   url: https://doi.org/10.1103/572s-84gk
   image: home/pub-expansion.jpg
   blurb: Abrupt and gradual pipe expansions produce nearly the same mean flow but organise their turbulence very differently.
+  order: 4
 
 - authors: Gupta, S., Ram, O., Lu, Y., Sharma, D., Rickett-Halama, S. A. C., DiPinto, L. M., Stratton, E. M., Rowles, T. K., Hazelkorn, R. A. & Katz, J.
   title: "On the dynamics of the aerosol plume in common bottlenose dolphin respiratory events"
@@ -75,6 +79,7 @@
   year: 2026
   volume: "13"
   url: https://doi.org/10.3389/fmars.2026.1748534
+  order: 6
 
 - authors: Jose, J. T., Ben-Harosh, A. & Ram, O.
   title: "On the application of refractive index matching to study the buoyancy-driven motion of spheres"
@@ -82,6 +87,7 @@
   year: 2026
   pages: "105597"
   url: https://doi.org/10.1016/j.ijmultiphaseflow.2025.105597
+  order: 5
 
 - authors: Reizman Einhorn, A., Jose, J. T., Zigelman, A., Gat, A. D. & Ram, O.
   title: "Interface shape surrounding anisotropic particles held at the liquid–gas interface"
