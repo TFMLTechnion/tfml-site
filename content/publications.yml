@@ -9,6 +9,14 @@
 # ------------------------------------------------------------------
 
 # --------------------------- Under review ----------------------------
+- authors: Jose, J. T. & Ram, O.
+  title: "uPrime: an open-source application and Python package for turbulence analysis of PIV and CFD velocity fields"
+  venue: Journal of Open Source Software
+  year: 2026
+  status: under review
+  url: https://doi.org/10.5281/zenodo.19376184
+  note: software on GitHub and PyPI
+
 - authors: Xiao, D., Jose, J. T., Parizat, A., Orange Kedem, R., Sznitman, J., Ram, O. & Shechtman, Y.
   title: "High-density monocular 3D particle image velocimetry by wavefront shaping and deep learning"
   venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
@@ -19,15 +27,17 @@
 
 - authors: Ben-Abu, E., Zavodnik, J., Zigelman, A., Ram, O., Brojan, M. & Gat, A. D.
   title: "Programming multistability in thin shells inspired by natural buckling modes"
-  venue: Advanced Functional Materials
+  venue: Advanced Materials Technologies
   year: 2026
-  status: under review
+  status: accepted
 
 - authors: Zuckerman, S., Jose, J. T., Levi, O. & Ram, O.
   title: "Flow separation and turbulence production over trapezoidal protrusions"
   venue: Experimental Thermal and Fluid Science
   year: 2026
   status: under review
+  url: https://arxiv.org/abs/2610.01570
+  note: arXiv:2610.01570
 
 # ---------------------------- Accepted -------------------------------
 - authors: Jose, J. T., Friedmann, G. & Ram, O.
