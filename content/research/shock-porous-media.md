@@ -9,6 +9,7 @@ summary: >-
 image: shock-porous-media.jpg          # Wix file: porousexample.JPG
 image_alt: Pressure traces behind a porous sample impinged by a shock wave
 related:
+  - Shock wave propagation in a conduit with a porous wall
   - Analysis of the pressure buildup behind rigid porous media
   - A simple constitutive model for predicting the pressure histories
   - On the pressure buildup behind an array of perforated plates

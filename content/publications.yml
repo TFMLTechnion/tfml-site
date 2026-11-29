@@ -9,6 +9,12 @@
 # ------------------------------------------------------------------
 
 # --------------------------- Under review ----------------------------
+- authors: Ben Haim, O., Gichon, Y., Heppner, R. & Ram, O.
+  title: "Shock wave propagation in a conduit with a porous wall"
+  venue: Experimental Thermal and Fluid Science
+  year: 2026
+  status: under review
+
 - authors: Jose, J. T. & Ram, O.
   title: "uPrime: an open-source application and Python package for turbulence analysis of PIV and CFD velocity fields"
   venue: Journal of Open Source Software
