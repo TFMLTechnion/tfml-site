@@ -4,7 +4,7 @@ date: 2026-11-29
 image: acs-prf-evaporation-setup.jpg
 summary: The American Chemical Society Petroleum Research Fund will support a two-year study of how liquid sprays evaporate on superheated surfaces, a new direction for the lab.
 ---
-The American Chemical Society Petroleum Research Fund has awarded the lab a New Directions grant of $125,000 for 2027–2028 for the project "Transient evaporation dynamics of liquid sprays on superheated surfaces".
+The American Chemical Society Petroleum Research Fund has awarded the lab a New Directions grant for 2027–2028 for the project "Transient evaporation dynamics of liquid sprays on superheated surfaces".
 
 When a liquid droplet lands on a metal surface far hotter than its boiling point, it spreads, boils, and may lift off on its own vapor. How fast it turns to vapor, and where that vapor goes, decides safety and performance in several petroleum operations: delayed coking, fired-heater tubes and reboilers, and steam-assisted recovery of heavy oil, where the vapor generation rate governs coking, pressure excursions and the risk of a boiling-liquid expanding-vapor explosion. Surprisingly, the transient evaporation rate at the temperatures and impact speeds found in practice has never been measured.
 
