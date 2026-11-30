@@ -14,6 +14,8 @@
   venue: Experimental Thermal and Fluid Science
   year: 2026
   status: under review
+  url: https://arxiv.org/abs/2611.37242
+  note: arXiv:2611.37242
 
 - authors: Jose, J. T. & Ram, O.
   title: "uPrime: an open-source application and Python package for turbulence analysis of PIV and CFD velocity fields"
