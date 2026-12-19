@@ -47,17 +47,16 @@
   url: https://arxiv.org/abs/2610.01570
   note: arXiv:2610.01570
 
-# ---------------------------- Accepted -------------------------------
+# ---------------------------- Published ------------------------------
 - authors: Jose, J. T., Friedmann, G. & Ram, O.
   title: "Coherent structure transport in turbulent axisymmetric pipe expansions"
   venue: Physical Review Fluids
   year: 2026
-  status: accepted
+  volume: 11(12)
+  pages: "124605"
   url: https://doi.org/10.1103/66js-32lz
-  note: arXiv:2603.19457          # volume and pages to follow once it is online
   order: 1
 
-# ---------------------------- Published ------------------------------
 - authors: Heppner, R., Chandravamsi, H., Gichon, Y., Frankel, S. H. & Ram, O.
   title: "Shock propagation through a local constriction"
   venue: Journal of Fluid Mechanics
