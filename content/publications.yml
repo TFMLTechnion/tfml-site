@@ -33,12 +33,6 @@
   url: https://arxiv.org/abs/2607.29163
   note: arXiv:2607.29163
 
-- authors: Ben-Abu, E., Zavodnik, J., Zigelman, A., Ram, O., Brojan, M. & Gat, A. D.
-  title: "Programming multistability in thin shells inspired by natural buckling modes"
-  venue: Advanced Materials Technologies
-  year: 2026
-  status: accepted
-
 - authors: Zuckerman, S., Jose, J. T., Levi, O. & Ram, O.
   title: "Flow separation and turbulence production over trapezoidal protrusions"
   venue: Experimental Thermal and Fluid Science
@@ -105,6 +99,13 @@
   pages: "105597"
   url: https://doi.org/10.1016/j.ijmultiphaseflow.2025.105597
   order: 5
+
+- authors: Ben-Abu, E., Zavodnik, J., Zigelman, A., Ram, O., Brojan, M. & Gat, A. D.
+  title: "Programming multistability in thin shells inspired by natural buckling modes"
+  venue: Advanced Materials Technologies
+  year: 2026
+  pages: "e71505"                 # published online 9 December 2026; no volume or issue yet
+  url: https://doi.org/10.1002/admt.71505
 
 - authors: Reizman Einhorn, A., Jose, J. T., Zigelman, A., Gat, A. D. & Ram, O.
   title: "Interface shape surrounding anisotropic particles held at the liquid–gas interface"
